@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+*,html{
+  font-family: "Inter", sans-serif;
+}
+
+@theme {
+  --color-header-color:#c0392b;
+  --color-primary:#d4a259;
+  --color-navlink-color:#f5f5f5;
+  --color-text-black:#000000;
+  --color-secondary:#fcf3f3;
+
+  --spacing-container: 1350px;
+  --spacing-small-container: 1200px;
+}
